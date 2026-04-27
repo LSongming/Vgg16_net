@@ -1,0 +1,2 @@
+# Vgg16_net
+使用pytorch实现完整的vgg16_net代码并进行训练
